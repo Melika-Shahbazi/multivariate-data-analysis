@@ -1,0 +1,7 @@
+# The dataset is not published here, only its link
+*.csv
+data/
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
